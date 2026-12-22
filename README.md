@@ -1,6 +1,6 @@
 # Donna Privacy & Support
 
-Public privacy and support information for Donna Tasks & Notes.
+Public privacy and support information for Donna Todos & Notes.
 
 Website: https://novaly.github.io/donna-support/
 
